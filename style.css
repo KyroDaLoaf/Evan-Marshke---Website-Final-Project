@@ -1,0 +1,405 @@
+/* Kyro Kyro, WEB FINAL, Silly Cats Central Styles, 2025-12-07 */
+
+/* Base */
+:root {
+  --bg: #fdfdfd;
+  --bg-alt: #ffffff;
+  --text: #222222;
+  --accent: #ff6fb1;
+  --accent-dark: #de4a94;
+  --accent-soft: #ffe5f3;
+  --border-soft: #e2e2e2;
+}
+
+body.dark-theme {
+  --bg: #111827;
+  --bg-alt: #020617;
+  --text: #e5e7eb;
+  --accent: #f472b6;
+  --accent-dark: #db2777;
+  --accent-soft: #4b1034;
+  --border-soft: #1f2937;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: var(--accent-dark);
+}
+
+a:hover,
+a:focus {
+  text-decoration: underline;
+}
+
+/* Layout */
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 1.5rem;
+  background: linear-gradient(90deg, var(--accent), #facc15);
+  color: #111827;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.logo-icon {
+  font-size: 1.5rem;
+}
+
+.site-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 0.75rem;
+}
+
+.site-nav a {
+  text-decoration: none;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  background: transparent;
+  color: #111827;
+}
+
+.site-nav a.active,
+.site-nav a:hover,
+.site-nav a:focus {
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.nav-toggle {
+  display: none;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  background: transparent;
+  color: #111827;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+}
+
+.theme-toggle {
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  background: transparent;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+/* Hero */
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1.2fr);
+  gap: 2rem;
+  padding: 2rem 1.5rem;
+}
+
+.hero-text h1 {
+  margin-top: 0;
+  font-size: 2.3rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+/* Buttons */
+
+.btn {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: var(--accent);
+  border-color: var(--accent-dark);
+  color: #111827;
+}
+
+.btn.secondary {
+  background: var(--bg-alt);
+  border-color: var(--border-soft);
+  color: var(--text);
+}
+
+.btn:hover,
+.btn:focus {
+  transform: translateY(-1px);
+}
+
+/* Sections */
+
+.page-header,
+.about,
+.contact,
+.extra-media,
+.gallery-controls,
+.info-panels,
+.grid-features,
+.clowder-section,
+.episode-spotlight {
+  padding: 1.5rem;
+}
+
+.grid-features {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.grid-features article {
+  background: var(--bg-alt);
+  border-radius: 1.25rem;
+  border: 1px solid var(--border-soft);
+  padding: 1.25rem;
+}
+
+.info-panels {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.info-panels article {
+  background: var(--accent-soft);
+  border-radius: 1.25rem;
+  padding: 1.25rem;
+}
+
+/* Characters */
+
+.character-grid {
+  display: grid;
+  gap: 1.25rem;
+  padding: 1.5rem;
+}
+
+.character-card {
+  background: var(--bg-alt);
+  border-radius: 1.25rem;
+  border: 1px solid var(--border-soft);
+  padding: 1.25rem;
+}
+
+.character-card img {
+  border-radius: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+/* Tables */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  background: var(--bg-alt);
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+caption {
+  padding: 0.75rem;
+  font-weight: 600;
+}
+
+th,
+td {
+  padding: 0.75rem;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+th {
+  text-align: left;
+  background: var(--accent-soft);
+}
+
+/* Episode spotlight */
+
+.episode-spotlight .spotlight-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.4fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+/* Gallery */
+
+.gallery-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.image-grid {
+  padding: 1.5rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.gallery-item {
+  background: var(--bg-alt);
+  border-radius: 1.25rem;
+  padding: 0.75rem;
+  border: 1px solid var(--border-soft);
+}
+
+.video-wrapper {
+  position: relative;
+  padding-top: 56.25%;
+  border-radius: 1.25rem;
+  overflow: hidden;
+}
+
+.video-wrapper iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Contact form */
+
+.contact {
+  background: var(--bg-alt);
+  border-radius: 1.25rem;
+  border: 1px solid var(--border-soft);
+  margin: 1.5rem;
+  padding: 1.5rem;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--border-soft);
+  background: var(--bg);
+  color: var(--text);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.helper-text {
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+.error-message {
+  font-size: 0.85rem;
+  color: #b91c1c;
+  min-height: 1.1em;
+}
+
+.success-message {
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+}
+
+/* Footer */
+
+.site-footer {
+  padding: 1rem 1.5rem 2rem;
+  text-align: center;
+  font-size: 0.9rem;
+  border-top: 1px solid var(--border-soft);
+}
+
+/* Responsive */
+
+@media (max-width: 799px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .episode-spotlight .spotlight-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .site-nav {
+    display: none;
+    width: 100%;
+  }
+
+  .site-nav.open {
+    display: block;
+  }
+
+  .site-nav ul {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: 0.75rem;
+  }
+
+  .nav-toggle {
+    display: inline-block;
+  }
+}
+
+@media (min-width: 800px) {
+  .grid-features {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .info-panels {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .character-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .image-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

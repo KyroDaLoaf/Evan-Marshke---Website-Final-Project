@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Kyro Kyro, WEB FINAL, Silly Cats Central About & Contact, 2025-12-07 -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Silly Cats Central – About &amp; Contact</title>
+  <meta name="description" content="About this Silly Cats fan archive and contact form for feedback and memories.">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="logo">
+    <span class="logo-icon" aria-hidden="true">🐱</span>
+    <span class="logo-text">Silly Cats Central</span>
+  </div>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+  <nav id="main-nav" class="site-nav">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="characters.html">Characters</a></li>
+      <li><a href="episodes.html">Episodes</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="about-contact.html" class="active">About &amp; Contact</a></li>
+    </ul>
+  </nav>
+  <button id="theme-toggle" class="theme-toggle" aria-pressed="false">Switch Theme</button>
+</header>
+
+<main>
+  <section class="about">
+    <h1>About This Project</h1>
+    <p>
+      Silly Cats Central is a student-made website that acts as a memory archive for the <strong>Silly Cats</strong> TV series.
+      Because the episodes can be hard to find, the goal is to help fans remember key characters, episodes and lore using information summarized from the Silly Cat TV Series Wiki.
+    </p>
+    <p>
+      This site is not official and is created under fair-use principles for educational purposes.
+      For the full, community-maintained reference, please visit the wiki directly.
+    </p>
+    <a class="btn secondary" href="https://sillycattvseries.fandom.com/wiki/Silly_Cat_Wiki" target="_blank" rel="noopener">
+      Go to the Silly Cat Wiki
+    </a>
+  </section>
+
+  <section class="contact">
+    <h2>Contact the Archivist</h2>
+    <p>
+      Use this form to share memories of the show, corrections to summaries, or ideas for additional features.
+    </p>
+
+    <form id="contact-form" novalidate>
+      <div class="form-group">
+        <label for="name">Name<span aria-hidden="true">*</span></label>
+        <input type="text" id="name" name="name" required>
+        <p class="error-message" id="name-error"></p>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email<span aria-hidden="true">*</span></label>
+        <input type="email" id="email" name="email" required>
+        <p class="error-message" id="email-error"></p>
+      </div>
+
+      <div class="form-group">
+        <label for="favorite-cat">Favorite Silly Cat</label>
+        <input type="text" id="favorite-cat" name="favorite-cat" placeholder="Jinx, Maxwell, Gakster, etc.">
+      </div>
+
+      <div class="form-group">
+        <label for="discovery">How did you discover Silly Cats?</label>
+        <select id="discovery" name="discovery">
+          <option value="">-- Please choose --</option>
+          <option value="tv">TV broadcast</option>
+          <option value="memes">Internet memes</option>
+          <option value="friends">Friends / family</option>
+          <option value="wiki">Wiki / online articles</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message<span aria-hidden="true">*</span></label>
+        <textarea id="message" name="message" rows="5" minlength="20" maxlength="1000" required></textarea>
+        <p class="helper-text">Please write at least 20 characters.</p>
+        <p class="error-message" id="message-error"></p>
+      </div>
+
+      <button type="submit" class="btn primary">Send Message</button>
+      <p class="success-message" id="form-success" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>&copy; 2025 Silly Cats Central – Fan project, not official.</p>
+</footer>
+</body>
+</html>
